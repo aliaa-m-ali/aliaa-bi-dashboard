@@ -9,7 +9,7 @@ filtered CSV export.
 Built for **BIDM – Section 5, Assignment 3** (OLAP, Interactive BI Dashboards, Git & Cloud
 Deployment).
 
-**Live app:** `https://<your-app-name>.streamlit.app` ← replace after you deploy (see [GUIDE_AR.md](GUIDE_AR.md))
+*Live app:* https://aliaa-bi-dashboard-yjd65swgh5jaafevzmhsa4.streamlit.app/
 
 ---
 
